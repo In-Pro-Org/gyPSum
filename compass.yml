@@ -1,0 +1,14 @@
+name: gyPSum
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/bf90f458-548a-4e04-bbff-9ae481c87532
+description: Set of Plaster templates for PowerShell authoring
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+  - synced-with-jsm
+customFields: null
